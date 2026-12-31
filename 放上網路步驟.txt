@@ -42,3 +42,4 @@ https://jadepei-chang.github.io/taiwan-food-english/
 - 404：最外層少了 index.html、檔名不對，或還在建置中，先等幾分鐘
 - 頁面開了但沒聲音：mp3 被放進資料夾、只上傳 ZIP，或檔名被改過
 - 更新後看到舊版：等 1～3 分鐘，再按 Ctrl+F5 強制重新整理
+2026-12-31 重新發布
